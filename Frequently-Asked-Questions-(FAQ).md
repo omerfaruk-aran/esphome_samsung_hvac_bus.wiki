@@ -1,5 +1,3 @@
-# Frequently Asked Questions (FAQ)
-
 ### Do I need to power cycle my Samsung devices to make it work?
 No, a power cycle is not necessary. However, the devices should be turned on to properly establish communication.
 
