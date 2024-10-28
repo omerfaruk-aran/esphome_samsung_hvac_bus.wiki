@@ -29,6 +29,8 @@ For the simplest setup, we recommend using the **M5STACK ATOM Lite** combined wi
 
 > **Note:** Some AC units provide power through the V1/V2 lines, which you can use to power your ESP device. However, if your AC unit does not have these lines, you will need to use an external power source.
 
+> **Note:** If your AC unit does not have the V1/V2 lines, and you are using a NASA-based device, you can obtain 12V power internally from the unit’s connector as demonstrated in [this discussion post](https://github.com/lanwin/esphome_samsung_ac/discussions/39#discussioncomment-8383733).
+
 ![M5STACK Wiring Diagram](https://github.com/omerfaruk-aran/esphome_samsung_hvac_bus/assets/32042186/42a6757d-bfcf-4a29-be87-cf1b204e248a)
 
 ## Important Considerations
