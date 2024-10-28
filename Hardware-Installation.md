@@ -1,5 +1,3 @@
-# Hardware Installation
-
 To use the ESPHome Samsung HVAC Bus component, you will need specific hardware to connect your ESP device to the communication bus of your Samsung AC unit. This guide will walk you through the recommended hardware and connection setup.
 
 ## Required Hardware
