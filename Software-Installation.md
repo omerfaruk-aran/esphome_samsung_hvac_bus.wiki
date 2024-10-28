@@ -1,5 +1,3 @@
-# Software Installation
-
 This page provides a step-by-step guide for installing and configuring the software required to integrate your Samsung HVAC units with ESPHome and Home Assistant.
 
 ## Step 1: Create a New ESPHome Device
