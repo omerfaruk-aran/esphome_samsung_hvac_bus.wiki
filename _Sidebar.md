@@ -12,7 +12,7 @@
 - [Troubleshooting](Troubleshooting)
 - [Development](Development)
 - [NASA vs NonNASA Protocols](NASA-vs-NonNASA-Protocols)
-- [Blueprints](Blueprints)
+- [Blueprints and Integrations](Blueprints-and-Integrations)
 
 ## Community & Credits
 - [FAQ](Frequently-Asked-Questions-(FAQ))
