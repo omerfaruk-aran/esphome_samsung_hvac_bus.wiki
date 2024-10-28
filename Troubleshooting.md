@@ -1,5 +1,3 @@
-# Troubleshooting
-
 This page contains helpful troubleshooting tips for resolving common issues that may arise during the installation and operation of the ESPHome Samsung HVAC integration.
 
 ## Common Issues and Solutions
