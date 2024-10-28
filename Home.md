@@ -33,4 +33,10 @@ Need help? Visit the [Troubleshooting](../Troubleshooting) page for common fixes
 ## 📢 Announcements & Community
 For the latest updates and discussions, visit our [Discussions](https://github.com/omerfaruk-aran/esphome_samsung_hvac_bus/discussions) section. We welcome contributions and feedback from the community! Special recognition goes to **Steve Wagner** ([@lanwin](https://github.com/lanwin)) for founding and shaping this project. 🚀
 
+We are grateful to all contributors who have played a role in developing and enhancing this project. Their dedication and efforts have shaped what this project is today.
+
+For a complete list of contributors and to learn more about their roles, visit our [Credits and Contributors](../Credits-and-Contributors) page.
+
+Your contributions are always appreciated! If you are interested in getting involved, please check out our [CONTRIBUTING.md](https://github.com/omerfaruk-aran/esphome_samsung_hvac_bus/blob/main/CONTRIBUTING.md) for guidelines on how to get started.
+
 Thank you for being part of the ESPHome Samsung HVAC community!
