@@ -1,5 +1,3 @@
-# Installation Guide
-
 Welcome to the **ESPHome Samsung HVAC Integration** installation guide! This guide will help you set up and configure your system smoothly.
 
 ## Step 1: Prerequisites and Compatibility
